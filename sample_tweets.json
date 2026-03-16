@@ -1,0 +1,100 @@
+{
+  "tweets": [
+    {
+      "author": "Sam Altman",
+      "handle": "sama",
+      "date": "2024-03-15",
+      "text": "AI is going to be the most transformative technology in human history. We're just at the beginning. The next decade will be unlike anything we've seen before.",
+      "likes": 48200,
+      "retweets": 8900
+    },
+    {
+      "author": "Andrej Karpathy",
+      "handle": "karpathy",
+      "date": "2024-03-15",
+      "text": "The best way to understand neural networks is to implement them from scratch. Not use a framework, not read papers. Just code. You'll be surprised how quickly intuition develops.",
+      "likes": 22100,
+      "retweets": 3400
+    },
+    {
+      "author": "Paul Graham",
+      "handle": "paulg",
+      "date": "2024-03-15",
+      "text": "Startups that succeed almost always do so by making something a small group of users love, not something a large group of users like. The most dangerous mistake is trying to please everyone.",
+      "likes": 31500,
+      "retweets": 6200
+    },
+    {
+      "author": "Yann LeCun",
+      "handle": "ylecun",
+      "date": "2024-03-15",
+      "text": "LLMs are impressive but they don't truly understand the world. They lack the kind of persistent memory, world models, and reasoning that humans use. We need different architectures.",
+      "likes": 18700,
+      "retweets": 4100
+    },
+    {
+      "author": "Lenny Rachitsky",
+      "handle": "lennysan",
+      "date": "2024-03-15",
+      "text": "The most underrated skill in product management: writing clearly. The best PMs I know write better than anyone else on their team. Writing forces you to think clearly.",
+      "likes": 14300,
+      "retweets": 2800
+    },
+    {
+      "author": "Marc Andreessen",
+      "handle": "pmarca",
+      "date": "2024-03-15",
+      "text": "Every great technology company was built on a contrarian bet. The best founders believe something true that almost no one else believes. That's the only way to find uncontested territory.",
+      "likes": 19800,
+      "retweets": 3900
+    },
+    {
+      "author": "Demis Hassabis",
+      "handle": "demishassabis",
+      "date": "2024-03-15",
+      "text": "AlphaFold has now predicted the structures of over 200 million proteins. This is accelerating drug discovery in ways we couldn't have imagined 5 years ago. Science is moving fast.",
+      "likes": 35600,
+      "retweets": 7200
+    },
+    {
+      "author": "Shreya Shankar",
+      "handle": "sh_reya",
+      "date": "2024-03-15",
+      "text": "Hot take: most AI failures in production aren't model failures — they're data pipeline failures. Fix your data quality issues before you fine-tune anything. Garbage in, garbage out.",
+      "likes": 9200,
+      "retweets": 1900
+    },
+    {
+      "author": "Pieter Levels",
+      "handle": "levelsio",
+      "date": "2024-03-15",
+      "text": "I make ~$3M/year revenue with my small set of apps. No funding, no employees, just a laptop and an internet connection. The internet is the greatest equalizer ever invented.",
+      "likes": 41000,
+      "retweets": 9100
+    },
+    {
+      "author": "Wes Roth",
+      "handle": "WesRothMoney",
+      "date": "2024-03-15",
+      "text": "Claude 3 Opus vs GPT-4 for coding: after using both extensively this week, Claude wins on complex multi-file refactors, GPT-4 wins on speed. Both are remarkable. It's a golden age.",
+      "likes": 7800,
+      "retweets": 1400
+    },
+    {
+      "author": "Cassie Kozyrkov",
+      "handle": "quaesita",
+      "date": "2024-03-15",
+      "text": "Decision intelligence is the discipline of turning information into better actions. AI is a tool in the decision-maker's toolkit, not a replacement for the decision-maker.",
+      "likes": 5600,
+      "retweets": 1100
+    },
+    {
+      "author": "Greg Brockman",
+      "handle": "gdb",
+      "date": "2024-03-15",
+      "text": "The key insight about building AGI is that it's primarily an engineering problem, not a scientific one. We have enough theory. What we need now is execution, safety research, and compute.",
+      "likes": 16400,
+      "retweets": 2700
+    }
+  ]
+}
